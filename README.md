@@ -4,6 +4,6 @@
 
 I’m drawn to theoretical physics. I like tracing equations back to their assumptions and explaining the steps in my own words.
 
-I love that one short equation can describe both the small swings of a pendulum and each normal mode of an ideal vibrating string.
+I love how the equations of motion emerge from a single idea — the principle of stationary action.
 
-<p align="center"><strong>q̈ + ω²q = 0</strong></p>
+<p align="center"><strong>δS = δ ∫<sub>t₁</sub><sup>t₂</sup> L(q, q̇, t) dt = 0</strong></p>

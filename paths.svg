@@ -1,24 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="164" viewBox="0 0 520 164">
-<title>Fixed endpoints A and B with a stationary path and four variations</title>
+<title>Fixed endpoints A and B with a stationary path and eight variations</title>
 <style>
 svg{color:#4676a0}text{font:italic 17px Georgia,serif;fill:currentColor}
 .trials{fill:none;stroke:#8995a6;stroke-width:1.25;stroke-dasharray:4 5;opacity:.56}
 @media(prefers-color-scheme:dark){svg{color:#9ecaf2}.trials{stroke:#acbaca}}
 @media(prefers-reduced-motion:no-preference){.trials path{animation:vary 10s ease-in-out infinite alternate}}
-@keyframes vary{0%,15%{d:var(--wide)}90%,100%{d:path('M42 110 C187 56 333 43 478 71')}}
+@keyframes vary{0%,15%{d:var(--wide)}90%,100%{d:var(--near)}}
 </style>
 <g class="trials">
-<path d="M42 110 C187 0 333 4 478 71" style="--wide:path('M42 110 C187 0 333 4 478 71')"/>
-<path d="M42 110 C187 19 333 70 478 71" style="--wide:path('M42 110 C187 19 333 70 478 71')"/>
-<path d="M42 110 C187 122 333 16 478 71" style="--wide:path('M42 110 C187 122 333 16 478 71')"/>
-<path d="M42 110 C187 182 333 150 478 71" style="--wide:path('M42 110 C187 182 333 150 478 71')"/>
-<path d="M42 110 C187 -17 333 -20 478 71" style="--wide:path('M42 110 C187 -17 333 -20 478 71')"/>
-<path d="M42 110 C187 40 333 -21 478 71" style="--wide:path('M42 110 C187 40 333 -21 478 71')"/>
-<path d="M42 110 C187 80 333 112 478 71" style="--wide:path('M42 110 C187 80 333 112 478 71')"/>
-<path d="M42 110 C187 166 333 97 478 71" style="--wide:path('M42 110 C187 166 333 97 478 71')"/>
+<path d="M42 110 C187 -17 333 -20 478 71" style="--wide:path('M42 110 C187 -17 333 -20 478 71');--near:path('M42 110 C187 19.5 333 11.5 478 71');animation-delay:-0s"/>
+<path d="M42 110 C187 21 333 16 478 71" style="--wide:path('M42 110 C187 21 333 16 478 71');--near:path('M42 110 C187 38.5 333 29.5 478 71');animation-delay:-1.2s"/>
+<path d="M42 110 C187 107 333 85 478 71" style="--wide:path('M42 110 C187 107 333 85 478 71');--near:path('M42 110 C187 81.5 333 64 478 71');animation-delay:-2.4s"/>
+<path d="M42 110 C187 168 333 143 478 71" style="--wide:path('M42 110 C187 168 333 143 478 71');--near:path('M42 110 C187 112 333 93 478 71');animation-delay:-3.5999999999999996s"/>
+<path d="M42 110 C187 9 333 163 478 71" style="--wide:path('M42 110 C187 9 333 163 478 71');--near:path('M42 110 C187 32.5 333 103 478 71');animation-delay:-0s"/>
+<path d="M42 110 C187 156 333 -82 478 71" style="--wide:path('M42 110 C187 156 333 -82 478 71');--near:path('M42 110 C187 106 333 -19.5 478 71');animation-delay:-1.2s"/>
+<path d="M42 110 C187 -77 333 121 478 71" style="--wide:path('M42 110 C187 -77 333 121 478 71');--near:path('M42 110 C187 -10.5 333 82 478 71');animation-delay:-2.4s"/>
+<path d="M42 110 C187 196 333 -10 478 71" style="--wide:path('M42 110 C187 196 333 -10 478 71');--near:path('M42 110 C187 126 333 16.5 478 71');animation-delay:-3.5999999999999996s"/>
 </g>
 <path d="M42 110 C187 56 333 43 478 71" fill="none" stroke="currentColor" stroke-width="2.5"/>
 <g fill="currentColor"><circle cx="42" cy="110" r="4"/><circle cx="478" cy="71" r="4"/></g>
 <text x="21" y="118">A</text><text x="489" y="76">B</text>
 </svg>
-

@@ -1,9 +1,11 @@
-<h2 align="center">Hi, I’m zeno ☾</h2>
+<h3 align="center">Hi, I’m zeno ☾</h3>
 
 <p align="center"><em>Physics undergraduate</em></p>
 
-I’m drawn to theoretical physics. I like tracing equations back to their assumptions and explaining the steps in my own words.
+<p align="center">What draws me to theoretical physics is how much can follow from a single idea.<br>
+I like working through a derivation until I can explain it in my own words.</p>
 
-I love how the equations of motion emerge from a single idea — the principle of stationary action.
-
-<p align="center"><strong>δS = δ ∫<sub>t₁</sub><sup>t₂</sup> L(q, q̇, t) dt = 0</strong></p>
+<p align="center">
+  <img src="./stationary-action.svg" width="360" alt="Hamilton’s principle: δS = δ ∫ from t₁ to t₂ L(q, q̇, t) dt = 0"><br>
+  <sub>Hamilton’s principle of stationary action</sub>
+</p>

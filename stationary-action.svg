@@ -5,5 +5,5 @@
 <path d="M64 41 Q51 27 12 15 Q30 34 49 35 Q32 28 27 24 Q50 32 64 41Z M59 43 Q46 37 25 34 Q39 45 59 43Z M57 46 Q47 45 38 46 Q48 53 57 46Z"/>
 <path d="M69 21 Q70 28 74 29 Q70 30 69 37 Q68 30 64 29 Q68 28 69 21Z"/></g>
 <use href="#wing" transform="translate(380 0) scale(-1 1)"/>
-<g font-size="23"><text x="86" y="44">δS = δ</text><text x="147" y="48" font-size="40">∫</text><text x="166" y="20" font-size="15">t₂</text><text x="159" y="60" font-size="15">t₁</text><text x="179" y="44">L(q, q̇, t) <tspan font-style="normal">d</tspan>t = 0</text></g>
+<g font-size="20"><text x="92" y="44">δS = δ</text><text x="147" y="48" font-size="40">∫</text><text x="166" y="20" font-size="15">t₂</text><text x="159" y="60" font-size="15">t₁</text><text x="175" y="44">L(q, q̇, t) <tspan font-style="normal">d</tspan>t = 0</text></g>
 </svg>
